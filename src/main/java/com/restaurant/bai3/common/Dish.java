@@ -1,4 +1,4 @@
-package com.restaurant.bai2.common;
+package com.restaurant.common;
 
 public class Dish {
     private Long id;

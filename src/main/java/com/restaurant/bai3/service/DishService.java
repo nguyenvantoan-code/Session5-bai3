@@ -1,6 +1,6 @@
-package com.restaurant.bai2.service;
+package com.restaurant.bai3.service;
 
-import com.restaurant.bai2.common.Dish;
+import com.restaurant.bai3.common.Dish;
 import java.util.List;
 
 public interface DishService {

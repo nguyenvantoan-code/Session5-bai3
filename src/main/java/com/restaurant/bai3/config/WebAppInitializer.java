@@ -1,6 +1,6 @@
-package com.restaurant.bai2.config;
+package com.restaurant.bai3.config;
 
-import com.restaurant.bai2.controller.WebConfig;
+import com.restaurant.bai3.controller.WebConfig;
 import org.springframework.web.servlet.support.AbstractAnnotationConfigDispatcherServletInitializer;
 
 public class WebAppInitializer extends AbstractAnnotationConfigDispatcherServletInitializer {

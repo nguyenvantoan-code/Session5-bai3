@@ -1,4 +1,4 @@
-package com.restaurant.bai2.controller;
+package com.restaurant.bai3.controller;
 
 import nz.net.ultraq.thymeleaf.layoutdialect.LayoutDialect;
 import org.springframework.context.ApplicationContext;
